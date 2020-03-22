@@ -2,6 +2,6 @@ desc here
 
 ## Systems
 
-[[High Level Generation|HLGeneration]]
+[[High Level Generation]]
 
-[[Low Level Generation|LLGeneration]]
+[[Low Level Generation]]
